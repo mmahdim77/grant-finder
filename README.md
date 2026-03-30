@@ -1,4 +1,4 @@
-# Publicus — Innovation Canada programs & historical grants
+# Grant Finder — Innovation Canada programs & historical grants
 
 Hybrid search over **live Innovation Canada programs** (synced from the public portal) and **federal proactive disclosure** grant/contribution records, with optional **semantic ranking** (OpenAI embeddings) and **embedding-based links** between current programs and past awards.
 

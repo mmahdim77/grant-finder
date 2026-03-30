@@ -330,7 +330,7 @@ export default function HomePage() {
   return (
     <main className="shell">
       <header className="hero">
-        <h1>Publicus Grants Discovery</h1>
+        <h1>Grant Finder</h1>
         <p>Match your project to programs with transparent scoring and grant evidence.</p>
       </header>
 

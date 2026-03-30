@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Publicus Grants Search MVP",
+  title: "Grant Finder",
   description: "Hybrid-scored grants discovery with historical evidence"
 };
 
