@@ -1,0 +1,26 @@
+.data/
+logs/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
+
+# Secrets
+.env
+.env.local
+web/.env
+web/.env.local
+
+# Large / downloaded datasets (see README for sources)
+Datasets/*.csv
+Datasets/*.xlsx
+Datasets/*.json
+
+# Internal / local assets (optional)
+assets/*.pdf
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
